@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>%d{HH:mm:ss.SSS} [%thread] %-5level %logger{40} -- %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- Уровень по умолчанию для всех логгеров -->
+    <root level="ERROR">
+        <appender-ref ref="CONSOLE"/>
+    </root>
+
+    <!-- Ваш код -->
+    <logger name="ru.practicum" level="DEBUG"/>
+
+    <!-- На случай, если потребуется отдельно настроить библиотеки -->
+    <logger name="org.springframework" level="ERROR"/>
+    <logger name="org.hibernate" level="ERROR"/>
+    <logger name="com.zaxxer" level="ERROR"/>
+    <logger name="ch.qos" level="ERROR"/>
+</configuration>
